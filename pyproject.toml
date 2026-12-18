@@ -5,10 +5,13 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "subnet-contracts"
 version = "0.1.0"
-description = "Versioned Bittensor subnet capability contracts, content-addressed artifact envelopes, and public-evidence diff schemas"
+description = "Versioned Bittensor subnet capability contracts, content-addressed artifact envelopes, and Bittensor GovernanceDiff public-evidence engine"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
+
+[project.scripts]
+subnet-contracts = "subnet_contracts.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
